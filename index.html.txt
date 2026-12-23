@@ -1,0 +1,49 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Quiz Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <div class="header">
+            <h1>Online Quiz Application</h1>
+            <p>Test Your Knowledge!</p>
+        </div>
+
+        <div class="quiz-box" id="quizBox">
+
+            <div class="quiz-info">
+                <span id="questionNumber">Question 1</span>
+                <span id="timer">Time: 15s</span>
+            </div>
+
+            <div class="progress">
+                <div id="progressBar"></div>
+            </div>
+
+            <h2 id="question">Question will appear here</h2>
+
+            <div id="answerButtons" class="answer-buttons"></div>
+
+            <button id="nextBtn" class="next-btn">Next Question</button>
+
+        </div>
+
+        <div class="result-box" id="resultBox">
+            <h2>Quiz Completed!</h2>
+            <h3 id="scoreText"></h3>
+            <p id="message"></p>
+            <button onclick="restartQuiz()">Play Again</button>
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
